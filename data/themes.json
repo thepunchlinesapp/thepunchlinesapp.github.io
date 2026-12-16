@@ -1,7 +1,10 @@
 {
   "lastmod": "2026-11-10",
+  "_lastmod": "lastmod vaut pour toute page sans lastmod propre. Le hub, chaque thème et l'accueil (accueilLastmod, à changer à la main quand index.html change) peuvent porter le leur.",
+  "accueilLastmod": "2026-12-16",
   "source": "Phrases tirées du catalogue français de l'app Punchlines (requête du 10/11/2026), triées à la main : phrases genrées, doublons, fautes, phrases vulgaires ou religieuses retirées. Aucune réécriture hors typographie.",
   "hub": {
+    "lastmod": "2026-12-16",
     "title": "Affirmations positives : {n} phrases puissantes, par thème",
     "h1": "Affirmations positives : des phrases puissantes à te répéter",
     "description": "Affirmations positives puissantes à te répéter chaque jour, et toutes nos listes par thème : matin, confiance en soi, amour, travail, sommeil.",
@@ -467,6 +470,61 @@
         "Je mérite le même respect que celui que j'accorde aux autres.",
         "J'ai de la chance en amour et j'en aurai toujours.",
         "Je reçois de l'amour chaque jour."
+      ]
+    },
+    {
+      "slug": "phrases-courtes",
+      "lastmod": "2026-12-16",
+      "catalogue": "phrases de 5 mots ou moins, toutes catégories, data/punchlines.json du 16/12/2026, rangées par likes dans l'app",
+      "name": "Phrases courtes",
+      "anchor": "phrases positives courtes",
+      "title": "Phrases positives courtes : {n} affirmations à retenir",
+      "h1": "Phrases positives courtes, à retenir du premier coup",
+      "description": "{n} phrases positives courtes, de deux à cinq mots, à retenir et à te redire quand ça coince. Tirées de l'app Punchlines.",
+      "teaser": "Cinq mots ou moins, faciles à garder en tête.",
+      "intro": [
+        "Une phrase positive courte, tu la retiens sans effort. Tu peux te la redire dans le métro, avant un rendez-vous ou au milieu d'une journée qui part de travers.",
+        "Toutes celles-ci tiennent en cinq mots ou moins. Elles viennent de l'app Punchlines, et les premières de la liste sont celles que les utilisateurs aiment le plus."
+      ],
+      "howto": "Prends-en une et écris-la là où tu la verras : fond d'écran, post-it sur le miroir, première ligne de tes notes. Redis-la dans ta tête chaque fois que tu tombes dessus. Courte, elle revient toute seule au moment où tu en as besoin.",
+      "related": ["confiance-en-soi", "anxiete", "estime-de-soi", "matin"],
+      "extra": "hub",
+      "phrases": [
+        "Je réussirai.",
+        "Je peux le faire.",
+        "Je m’autorise à réussir.",
+        "Un pas à la fois.",
+        "Je me relève toujours, t’inquiète.",
+        "J’ai confiance en moi.",
+        "Je lâche pas, je m'adapte.",
+        "Je n'ai rien à prouver.",
+        "Je gère.",
+        "Je me reconnecte à l’essentiel.",
+        "C’est ok, je suis ok.",
+        "J’assume que tout m’est possible.",
+        "Ma voix compte.",
+        "Je me respecte.",
+        "Je perds pas, j’apprends.",
+        "Je reviens à moi.",
+        "Je suis assez.",
+        "Je suis ma maison.",
+        "Je commence solide.",
+        "Je suis en sécurité.",
+        "Je suis une évidence.",
+        "Je choisis mes batailles.",
+        "Je choisis ma vibe.",
+        "Je garde le cap.",
+        "Je m’écoute d’abord.",
+        "Je me choisis.",
+        "Je protège mon énergie.",
+        "Mon repos est productif.",
+        "Je respire, ça ira.",
+        "Un jour après l’autre.",
+        "Ça passera.",
+        "Je me laisse tranquille.",
+        "J’écoute, j’ajuste, j’avance.",
+        "Je mérite la paix.",
+        "Je crois en demain."
       ]
     }
   ]

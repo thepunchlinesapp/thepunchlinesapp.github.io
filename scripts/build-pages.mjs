@@ -527,9 +527,9 @@ for (const th of themes) {
 
 {
   const urls = [
-    { loc: '/', prio: '1.0' },
-    { loc: urlHub, prio: '0.9' },
-    ...themes.map((th) => ({ loc: urlTheme(th.slug), prio: '0.8' })),
+    { loc: '/', prio: '1.0', lastmod: data.accueilLastmod },
+    { loc: urlHub, prio: '0.9', lastmod: data.hub.lastmod },
+    ...themes.map((th) => ({ loc: urlTheme(th.slug), prio: '0.8', lastmod: th.lastmod })),
     { loc: urlComp, prio: '0.7', lastmod: comp.lastmod },
     { loc: '/support.html', prio: '0.3' },
     { loc: '/privacy.html', prio: '0.2' },
