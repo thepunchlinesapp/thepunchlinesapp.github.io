@@ -1,10 +1,10 @@
 {
   "lastmod": "2026-11-10",
   "_lastmod": "lastmod vaut pour toute page sans lastmod propre. Le hub, chaque thème et l'accueil (accueilLastmod, à changer à la main quand index.html change) peuvent porter le leur.",
-  "accueilLastmod": "2026-12-16",
+  "accueilLastmod": "2026-12-23",
   "source": "Phrases tirées du catalogue français de l'app Punchlines (requête du 10/11/2026), triées à la main : phrases genrées, doublons, fautes, phrases vulgaires ou religieuses retirées. Aucune réécriture hors typographie.",
   "hub": {
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-23",
     "title": "Affirmations positives : {n} phrases puissantes, par thème",
     "h1": "Affirmations positives : des phrases puissantes à te répéter",
     "description": "Affirmations positives puissantes à te répéter chaque jour, et toutes nos listes par thème : matin, confiance en soi, amour, travail, sommeil.",
@@ -14,24 +14,78 @@
     ],
     "howto": "Choisis une ou deux phrases, pas plus. Lis-les le matin et le soir pendant une semaine, puis change si tu en as envie. Ce qui compte, c'est d'y revenir souvent.",
     "phrases": [
-      { "text": "Je n'ai rien à prouver à personne.", "theme": "estime-de-soi" },
-      { "text": "Je fais confiance à la personne que je deviens.", "theme": "confiance-en-soi" },
-      { "text": "Tout est possible aujourd'hui.", "theme": "matin" },
-      { "text": "Je lâche prise sur ce que je ne peux pas contrôler.", "theme": "anxiete" },
-      { "text": "Je me traite mieux que quiconque.", "theme": "amour-de-soi" },
-      { "text": "Ma valeur ne dépend pas de l'opinion des autres.", "theme": "estime-de-soi" },
-      { "text": "L'amour que je cherche est en train de me chercher.", "theme": "amour" },
-      { "text": "Je ne suis pas où je veux être, mais je ne suis plus où j'étais.", "theme": "rupture-amoureuse" },
-      { "text": "Il y a assez de tout pour tout le monde, y compris pour moi.", "theme": "argent" },
-      { "text": "Je deviens une menace pour mes doutes.", "theme": "confiance-en-soi" },
-      { "text": "Ce que je ressens est inconfortable, et ça va passer.", "theme": "anxiete" },
-      { "text": "Je laisse le stress hors du lit.", "theme": "soir" },
-      { "text": "Je fais mon job et les résultats parlent.", "theme": "travail" },
-      { "text": "Je peux apprendre sans me juger.", "theme": "amour-de-soi" },
-      { "text": "Ma journée m'appartient.", "theme": "matin" },
-      { "text": "Je mérite du vrai, pas du vite fait.", "theme": "amour" },
-      { "text": "Je respire, le reste attendra.", "theme": "anxiete" },
-      { "text": "Ce qui me rend chelou me rend unique.", "theme": "estime-de-soi" }
+      {
+        "text": "Je n'ai rien à prouver à personne.",
+        "theme": "estime-de-soi"
+      },
+      {
+        "text": "Je fais confiance à la personne que je deviens.",
+        "theme": "confiance-en-soi"
+      },
+      {
+        "text": "Tout est possible aujourd'hui.",
+        "theme": "matin"
+      },
+      {
+        "text": "Je lâche prise sur ce que je ne peux pas contrôler.",
+        "theme": "anxiete"
+      },
+      {
+        "text": "Je me traite mieux que quiconque.",
+        "theme": "amour-de-soi"
+      },
+      {
+        "text": "Ma valeur ne dépend pas de l'opinion des autres.",
+        "theme": "estime-de-soi"
+      },
+      {
+        "text": "L'amour que je cherche est en train de me chercher.",
+        "theme": "amour"
+      },
+      {
+        "text": "Je ne suis pas où je veux être, mais je ne suis plus où j'étais.",
+        "theme": "rupture-amoureuse"
+      },
+      {
+        "text": "Il y a assez de tout pour tout le monde, y compris pour moi.",
+        "theme": "argent"
+      },
+      {
+        "text": "Je deviens une menace pour mes doutes.",
+        "theme": "confiance-en-soi"
+      },
+      {
+        "text": "Ce que je ressens est inconfortable, et ça va passer.",
+        "theme": "anxiete"
+      },
+      {
+        "text": "Je laisse le stress hors du lit.",
+        "theme": "soir"
+      },
+      {
+        "text": "Je fais mon job et les résultats parlent.",
+        "theme": "travail"
+      },
+      {
+        "text": "Je peux apprendre sans me juger.",
+        "theme": "amour-de-soi"
+      },
+      {
+        "text": "Ma journée m'appartient.",
+        "theme": "matin"
+      },
+      {
+        "text": "Je mérite du vrai, pas du vite fait.",
+        "theme": "amour"
+      },
+      {
+        "text": "Je respire, le reste attendra.",
+        "theme": "anxiete"
+      },
+      {
+        "text": "Ce qui me rend chelou me rend unique.",
+        "theme": "estime-de-soi"
+      }
     ]
   },
   "themes": [
@@ -49,7 +103,12 @@
         "Choisis celle qui te fait sourire aujourd'hui. Demain, ce sera peut-être une autre."
       ],
       "howto": "Lis une phrase avant de regarder tes messages, ou pendant que le café coule. Dis-la une fois à voix haute, même si ta voix n'est pas encore réveillée. Si une phrase te plaît, garde-la toute la semaine.",
-      "related": ["confiance-en-soi", "soir", "travail", "estime-de-soi"],
+      "related": [
+        "confiance-en-soi",
+        "soir",
+        "travail",
+        "estime-de-soi"
+      ],
       "extra": "hub",
       "phrases": [
         "Tout est possible aujourd'hui.",
@@ -93,7 +152,12 @@
         "Voici des affirmations positives pour la confiance en soi, des plus douces à celles qui mettent tes doutes KO."
       ],
       "howto": "Avant un moment qui te stresse, un entretien ou un premier rendez-vous, choisis une phrase et répète-la trois fois. Garde celle qui marche le mieux pour toi dans tes notes : tu l'auras sous la main la prochaine fois.",
-      "related": ["estime-de-soi", "amour-de-soi", "travail", "matin"],
+      "related": [
+        "estime-de-soi",
+        "amour-de-soi",
+        "travail",
+        "matin"
+      ],
       "extra": "comparatif",
       "phrases": [
         "J'ai confiance en moi.",
@@ -137,7 +201,12 @@
         "Ces affirmations positives pour l'estime de soi te rappellent que tu n'as rien à prouver. Certaines sont sérieuses, d'autres viennent avec supplément chantilly."
       ],
       "howto": "Quand tu te compares aux autres, arrête-toi une seconde et relis une de ces phrases. Tu peux aussi en écrire une sur un post-it, collé sur le miroir de la salle de bain.",
-      "related": ["confiance-en-soi", "amour-de-soi", "rupture-amoureuse", "travail"],
+      "related": [
+        "confiance-en-soi",
+        "amour-de-soi",
+        "rupture-amoureuse",
+        "travail"
+      ],
       "extra": "hub",
       "phrases": [
         "Je n'ai rien à prouver à personne.",
@@ -181,7 +250,12 @@
         "Pas besoin d'y croire à fond tout de suite. Commence par les lire."
       ],
       "howto": "Le soir, repense à un moment de ta journée où ta petite voix a été sévère. Choisis une phrase de la liste et dis-la à la place de ce qu'elle t'a dit. Recommence le lendemain avec une autre.",
-      "related": ["estime-de-soi", "confiance-en-soi", "amour", "rupture-amoureuse"],
+      "related": [
+        "estime-de-soi",
+        "confiance-en-soi",
+        "amour",
+        "rupture-amoureuse"
+      ],
       "extra": "comparatif",
       "phrases": [
         "Je mérite l'amour et le respect, y compris de moi-même.",
@@ -225,7 +299,12 @@
         "Un budget reste utile. Ces phrases rendent juste le sujet plus léger."
       ],
       "howto": "Lis une phrase avant d'ouvrir ton appli bancaire ou de faire tes comptes. Commence par celle qui te paraît la moins exagérée : c'est souvent la plus facile à croire au début.",
-      "related": ["travail", "confiance-en-soi", "matin", "estime-de-soi"],
+      "related": [
+        "travail",
+        "confiance-en-soi",
+        "matin",
+        "estime-de-soi"
+      ],
       "extra": "hub",
       "phrases": [
         "Je mérite d'avoir une vie financière abondante.",
@@ -269,7 +348,12 @@
         "Si l'anxiété prend trop de place, parles-en à un médecin ou à un psy. Ces phrases viennent en plus, pour les petits moments."
       ],
       "howto": "Choisis une phrase courte, comme « Je respire, ça ira. » Inspire en lisant le début, expire sur la fin. Recommence trois ou quatre fois, sans forcer.",
-      "related": ["soir", "amour-de-soi", "matin", "confiance-en-soi"],
+      "related": [
+        "soir",
+        "amour-de-soi",
+        "matin",
+        "confiance-en-soi"
+      ],
       "extra": "comparatif",
       "phrases": [
         "Je me détends et j'installe le calme en moi.",
@@ -313,7 +397,12 @@
         "Lis-les doucement, sans chercher à tout retenir."
       ],
       "howto": "Lis une ou deux phrases, puis pose ton téléphone loin du lit. Répète-les dans ta tête au rythme de ta respiration. Si ton esprit repart ailleurs, reviens simplement à la phrase.",
-      "related": ["anxiete", "matin", "amour-de-soi", "estime-de-soi"],
+      "related": [
+        "anxiete",
+        "matin",
+        "amour-de-soi",
+        "estime-de-soi"
+      ],
       "extra": "hub",
       "phrases": [
         "Demain est un nouveau jour, et ce soir je me repose.",
@@ -355,7 +444,12 @@
         "Ces affirmations positives pour le travail te rappellent ce que tu sais faire, et où tu veux aller."
       ],
       "howto": "Lis une phrase avant d'ouvrir tes mails, ou juste avant une réunion. Tu peux aussi en garder une en fond d'écran sur ton ordinateur, pour la croiser entre deux tâches.",
-      "related": ["confiance-en-soi", "argent", "matin", "estime-de-soi"],
+      "related": [
+        "confiance-en-soi",
+        "argent",
+        "matin",
+        "estime-de-soi"
+      ],
       "extra": "comparatif",
       "phrases": [
         "Je fais chaque jour un pas de plus vers mes rêves.",
@@ -399,7 +493,12 @@
         "Ces affirmations positives après une rupture t'aident à revenir vers toi, une phrase à la fois. Prends celles qui te font du bien et laisse les autres."
       ],
       "howto": "Quand l'envie d'écrire à ton ex arrive, lis une phrase à la place, puis une deuxième. Tu peux aussi en mettre une en fond d'écran, pour la voir chaque fois que tu prends ton téléphone.",
-      "related": ["amour-de-soi", "amour", "estime-de-soi", "anxiete"],
+      "related": [
+        "amour-de-soi",
+        "amour",
+        "estime-de-soi",
+        "anxiete"
+      ],
       "extra": "hub",
       "phrases": [
         "Je laisse hier derrière.",
@@ -443,7 +542,12 @@
         "Ces affirmations positives sur l'amour parlent de respect et de ce que tu mérites. Certaines sont tendres, d'autres ont du caractère."
       ],
       "howto": "Lis une phrase avant un rendez-vous, ou quand tu doutes d'une relation. Celles qui te font un peu réagir méritent souvent d'être relues.",
-      "related": ["amour-de-soi", "rupture-amoureuse", "estime-de-soi", "confiance-en-soi"],
+      "related": [
+        "amour-de-soi",
+        "rupture-amoureuse",
+        "estime-de-soi",
+        "confiance-en-soi"
+      ],
       "extra": "comparatif",
       "phrases": [
         "Je mérite un amour entier et du respect.",
@@ -487,7 +591,12 @@
         "Toutes celles-ci tiennent en cinq mots ou moins. Elles viennent de l'app Punchlines, et les premières de la liste sont celles que les utilisateurs aiment le plus."
       ],
       "howto": "Prends-en une et écris-la là où tu la verras : fond d'écran, post-it sur le miroir, première ligne de tes notes. Redis-la dans ta tête chaque fois que tu tombes dessus. Courte, elle revient toute seule au moment où tu en as besoin.",
-      "related": ["confiance-en-soi", "anxiete", "estime-de-soi", "matin"],
+      "related": [
+        "confiance-en-soi",
+        "anxiete",
+        "estime-de-soi",
+        "matin"
+      ],
       "extra": "hub",
       "phrases": [
         "Je réussirai.",
@@ -525,6 +634,65 @@
         "J’écoute, j’ajuste, j’avance.",
         "Je mérite la paix.",
         "Je crois en demain."
+      ]
+    },
+    {
+      "slug": "reussite",
+      "lastmod": "2026-12-23",
+      "catalogue": "phrases sur la réussite, le succès, les objectifs et les victoires, toutes catégories, data/punchlines.json du 23/12/2026, rangées par likes dans l'app",
+      "name": "Réussite",
+      "anchor": "affirmations positives pour la réussite",
+      "title": "Affirmations positives réussite et succès : {n} phrases",
+      "h1": "Affirmations positives pour la réussite et le succès",
+      "description": "{n} affirmations positives pour la réussite : avant un examen, un concours ou un grand projet, des phrases pour croire que tu peux y arriver.",
+      "teaser": "Avant un examen, un concours ou un grand projet.",
+      "intro": [
+        "Un examen qui approche, un concours, un projet qui compte : à ce moment-là, la petite voix qui dit « tu vas rater » parle souvent plus fort que les autres.",
+        "Ces affirmations positives pour la réussite lui répondent. Elles viennent de l'app Punchlines, et les premières de la liste sont celles que les utilisateurs aiment le plus."
+      ],
+      "howto": "Avant un examen, choisis une phrase et redis-la pendant tes révisions, puis le matin de l'épreuve, juste avant d'entrer. Elle ne remplace pas le travail : elle t'aide à y aller sans te saboter. Pour un projet plus long, écris-en une en haut de ta liste de choses à faire et relis-la chaque fois que tu coches une case.",
+      "related": [
+        "travail",
+        "confiance-en-soi",
+        "anxiete",
+        "matin"
+      ],
+      "extra": "hub",
+      "phrases": [
+        "Je réussirai.",
+        "Je m’autorise à réussir.",
+        "Je vais réaliser tous mes rêves.",
+        "Je vais devenir la personne qui réussit mes objectifs.",
+        "Chaque échec est une nouvelle chance de réussir.",
+        "Je réussis à devenir la personne de mes rêves.",
+        "Je célèbre les petites victoires comme des feux d’artifice.",
+        "J’aligne toutes mes actions avec mes rêves.",
+        "Je reste focus même au milieu du bruit.",
+        "Je dépasse mes limites dès que je les vois.",
+        "Je m’amuse à planter les graines de ma réussite.",
+        "J’empile les victoires comme des Lego.",
+        "Je suis dans une énergie de victoire.",
+        "Je m’autorise à réussir aujourd’hui.",
+        "J’honore mes objectifs.",
+        "Je n’ai peur ni de l’échec, ni du succès.",
+        "Je commence frais, focus, fort.",
+        "Je suis digne de tous mes rêves.",
+        "Je m’autorise à célébrer mes petites victoires.",
+        "Je mérite la réussite.",
+        "Je réussis naturellement.",
+        "J’attire le succès comme un aimant.",
+        "Je suis digne de succès.",
+        "Chaque jour, j’essaie et je progresse.",
+        "Aujourd’hui me rapproche de mon objectif.",
+        "Je me vois clairement atteindre mon plein potentiel.",
+        "Je transforme les obstacles en tremplin vers le succès.",
+        "Je peux réussir à ma manière.",
+        "Je suis en train de me dépasser.",
+        "Je suis capable de rebondir.",
+        "Je suis en train de réussir.",
+        "Je suis capable.",
+        "Mon potentiel est infini.",
+        "Je mérite le succès."
       ]
     }
   ]
