@@ -1,10 +1,10 @@
 {
   "lastmod": "2026-11-10",
   "_lastmod": "lastmod vaut pour toute page sans lastmod propre. Le hub, chaque thème et l'accueil (accueilLastmod, à changer à la main quand index.html change) peuvent porter le leur.",
-  "accueilLastmod": "2026-12-23",
+  "accueilLastmod": "2026-12-30",
   "source": "Phrases tirées du catalogue français de l'app Punchlines (requête du 10/11/2026), triées à la main : phrases genrées, doublons, fautes, phrases vulgaires ou religieuses retirées. Aucune réécriture hors typographie.",
   "hub": {
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-30",
     "title": "Affirmations positives : {n} phrases puissantes, par thème",
     "h1": "Affirmations positives : des phrases puissantes à te répéter",
     "description": "Affirmations positives puissantes à te répéter chaque jour, et toutes nos listes par thème : matin, confiance en soi, amour, travail, sommeil.",
@@ -693,6 +693,66 @@
         "Je suis capable.",
         "Mon potentiel est infini.",
         "Je mérite le succès."
+      ]
+    },
+    {
+      "slug": "bonheur",
+      "lastmod": "2026-12-30",
+      "catalogue": "phrases sur la joie, le bonheur, la gratitude, la légèreté et la paix, catégorie joie et voisines, data/punchlines.json du 30/12/2026, sans les phrases au masculin ni celles déjà sur une autre page, rangées par likes dans l'app",
+      "name": "Bonheur",
+      "anchor": "affirmations positives pour le bonheur",
+      "title": "Affirmations positives bonheur et joie de vivre : {n} phrases",
+      "h1": "Affirmations positives pour le bonheur et la joie de vivre",
+      "description": "{n} affirmations positives pour le bonheur : des phrases pour retrouver la joie de vivre, la gratitude et un peu de légèreté au quotidien.",
+      "teaser": "Pour retrouver la joie de vivre et un peu de légèreté.",
+      "intro": [
+        "Le bonheur ne tombe pas du ciel un beau matin. Il se glisse dans des petits moments : un café au soleil, un fou rire, une journée qui se passe bien. Le souci, c'est qu'on ne les remarque pas toujours.",
+        "Ces affirmations positives pour le bonheur t'aident à les voir. Elles viennent de l'app Punchlines, et les premières de la liste sont celles que les utilisateurs aiment le plus."
+      ],
+      "howto": "Le matin, choisis une phrase et redis-la en te préparant. Le soir, repense à un moment de la journée qui lui donne raison, même tout petit. Si une phrase te paraît trop loin de ce que tu vis en ce moment, prends-en une plus douce dans la liste : personne ne te demande de sourire à tout prix.",
+      "related": [
+        "matin",
+        "amour-de-soi",
+        "anxiete",
+        "phrases-courtes"
+      ],
+      "extra": "comparatif",
+      "phrases": [
+        "Tous les matins je choisis le bonheur.",
+        "J’ai clairement prévu de kiffer ma vie aujourd’hui.",
+        "Je suis en vie et ça fait grave plaisir.",
+        "Même le soleil a le seum de ma chaleur intérieure.",
+        "Je suis en paix avec qui je deviens.",
+        "Je rayonne dès que je suis pleinement moi-même.",
+        "Je suis libre d’être moi à 100 %.",
+        "Mon sourire est une révolution silencieuse.",
+        "Je porte ce qui me va le mieux aujourd’hui : la joie.",
+        "Je dis oui à ce qui m’élève.",
+        "Je danse un zouk avec ma vie.",
+        "Je respire, je me détends.",
+        "Mon bien-être est une priorité, pas un luxe.",
+        "Ma présence est un cadeau.",
+        "Je suis dans la gratitude chaque jour.",
+        "J’ouvre la porte au positif.",
+        "Je me connecte à ce qui me fait du bien.",
+        "Je suis en paix avec ce jour.",
+        "J’avance avec légèreté.",
+        "Je me sens bien, là, maintenant.",
+        "Je prends le temps d’exister.",
+        "Je suis dans le bon mood.",
+        "La lumière du jour me recharge.",
+        "Je me réveille avec gratitude.",
+        "Je commence léger.",
+        "Cette journée mérite d'être célébrée.",
+        "Je m’ouvre aux bonnes surprises.",
+        "Ma paix est non négociable.",
+        "Ma paix intérieure ne dépend de personne d’autre.",
+        "Je laisse mon cœur s’alléger.",
+        "Je suis une belle énergie.",
+        "Je choisis le bonheur.",
+        "Je suis en paix avec moi-même.",
+        "Je fais confiance à la vie.",
+        "Je choisis la joie."
       ]
     }
   ]
